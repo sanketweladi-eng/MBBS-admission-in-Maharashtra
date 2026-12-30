@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get guidance | MBBS Admission in Maharashtra | A guide for parents</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">MedPath Maharashtra</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="index.html">Home</a><a href="after-12th.html">After 12th</a><a href="study.html">India and abroad</a><a href="webinars.html">Webinars and counselling</a><a href="admission-steps.html">Admission steps</a><a href="documents.html">Documents</a><a href="guidance.html" class='on'>Get guidance</a></nav></div></header>
+<main>
+<section id="help"><div class="wrap">
+<h2>Ask for admission guidance</h2>
+<form class="box" id="enquiry">
+  <div class="two">
+    <label>Parent’s name<input required autocomplete="name"></label>
+    <label>Mobile number<input required type="tel" pattern="[6-9][0-9]{9}" title="10-digit Indian mobile number" autocomplete="tel-national"></label>
+    <label>NEET score<input type="number" min="-180" max="720"></label>
+    <label>Category<select><option>OPEN</option><option>OBC</option><option>SC</option><option>ST</option><option>EWS</option><option>VJ</option><option>NT</option></select></label>
+  </div>
+  <label>I am interested in<select id="service"><option>Admission guidance</option><option>Free webinar</option><option>Paid counselling</option></select></label>
+  <button>Request a call</button>
+  <button type="button" id="csv" hidden>Download spreadsheet (CSV)</button>
+  <p id="sent" role="status" hidden>Demo only: your details were checked but not sent. Connect this form to a backend to receive enquiries.</p>
+</form>
+</div></section><section><div class="wrap"><h2>What happens next</h2><div class="two"><div class="box"><h3>In this demo</h3><ul><li>The form checks your details</li><li>Download them as a spreadsheet</li></ul></div><div class="box"><h3>Helpful to mention</h3><ul><li>NEET score and category</li><li>India, abroad or both</li></ul></div></div></div></section>
+</main>
+<footer><div class="wrap">
+  <p>This is an information guide, not an official government website. Rules and dates change, so confirm them on the <a href="https://cetcell.mahacet.org">CET Cell</a> and <a href="https://mcc.nic.in">MCC</a> portals.</p>
+</div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
